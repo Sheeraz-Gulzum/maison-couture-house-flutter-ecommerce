@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "798662424614",
+    "project_id": "maison-couture-bc9b3",
+    "storage_bucket": "maison-couture-bc9b3.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:798662424614:android:bf0952d802963460e7cee7",
+        "android_client_info": {
+          "package_name": "com.example.flutter_frontend"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCYIoK_Z9Paq2F3d1zIiCsa2zC1nKBPS3w"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
